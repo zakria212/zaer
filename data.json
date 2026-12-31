@@ -1,0 +1,1208 @@
+{
+ "_notes": "ملف أبي سعد (الإصدار 2.0.0، 31 ديسمبر 2026) بالتعديلات الخمس التي وافق عليها: حذف color_hex (الألوان من الهوية)، نص البطاقة بلا جنسية، لا ملفات صوت بعد (صوت الجوال للعربية)، جمل (...) لها خانة، أرقام الطوارئ متحقق منها. وفي 31 ديسمبر: فُصلت جمل الخيارين (منى/عرفات، دجاج/لحم، محفظة/بطاقة، شكرًا/جزاك الله، نعم/لا) وصُحّح بشتو خمس جمل بموافقته. وأُضيف سطر إنجليزي لكل جملة (en) بطلبه في 31 ديسمبر. وأضيفت 32 جملة في خمسة أقسام (العمرة، المدينة، الحج، الأماكن والطوارئ، العمل والإقامة) ببشتو أبي سعد في 31 ديسمبر.",
+ "app_info": {
+  "version": "2.0.0",
+  "default_language": "ps",
+  "target_language": "ar",
+  "supported_languages": [
+   "ar",
+   "ps"
+  ]
+ },
+ "emergency_card_template": {
+  "header_ar": "السَّلَامُ عَلَيْكُمْ، أَنَا لَا أَتَحَدَّثُ الْعَرَبِيَّةَ، أَرْجُو مُسَاعَدَتِي لِلْوُصُولِ إِلَى سَكَنِي أَوِ الِاتِّصَالِ بِمُشْرِفِي.",
+  "header_ps": "السلام علیکم، زه په عربي نه پوهیږم، مهرباني وکړئ ما سره زما استوګنځي ته د رسیدو یا زما له مشر سره د اړیکې نیولو کې مرسته وکړئ.",
+  "fields": {
+   "pilgrim_name": "",
+   "hotel_name": "",
+   "hotel_address": "",
+   "room_number": "",
+   "mina_camp_number": "",
+   "arafat_camp_number": "",
+   "supervisor_phone": "",
+   "medical_notes": ""
+  },
+  "quick_dial": [
+   {
+    "label_ar": "الطوارئ الموحد",
+    "label_ps": "بیړنۍ مرسته",
+    "number": "911"
+   },
+   {
+    "label_ar": "الهلال الأحمر",
+    "label_ps": "امبولانس",
+    "number": "997"
+   }
+  ],
+  "header_en": "Peace be upon you. I do not speak Arabic. Please help me reach my accommodation or contact my supervisor."
+ },
+ "categories": [
+  {
+   "id": "cat_haram",
+   "title": {
+    "ar": "الحرم والمناسك",
+    "ps": "حرم او مناسک"
+   },
+   "icon": "ic_kaaba",
+   "order": 1,
+   "phrases": [
+    {
+     "id": "p_002",
+     "text": {
+      "ar": "أَيْنَ دَوْرَاتُ الْمِيَاهِ؟",
+      "ps": "تشنابونه چیرته دي؟",
+      "ps_phonetic_ar": "تَشْنَابُونَهْ چِيرْتَهْ دِي؟",
+      "en": "Where are the toilets?"
+     },
+     "icon": "ic_wc",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_003",
+     "text": {
+      "ar": "أَيْنَ مَكَانُ الْوُضُوءِ؟",
+      "ps": "د اودس ځای چیرته دی؟",
+      "ps_phonetic_ar": "دَ أَوْدَسْ زَايْ چِيرْتَهْ دِي؟",
+      "en": "Where is the ablution (wudu) area?"
+     },
+     "icon": "ic_wudu",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_004",
+     "text": {
+      "ar": "أَيْنَ أَضَعُ الْحِذَاءَ؟",
+      "ps": "خپلې څپلۍ چیرته کیږدم؟",
+      "ps_phonetic_ar": "خْپِلِي تْسَپْلِي چِيرْتَهْ كِيژْدَمْ؟",
+      "en": "Where can I put my shoes?"
+     },
+     "icon": "ic_shoes",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_005",
+     "text": {
+      "ar": "أَيْنَ مُصَلَّى النِّسَاءِ؟",
+      "ps": "د ښځو د لمانځه ځای چیرته دی؟",
+      "ps_phonetic_ar": "دَ خَدْزُو دَ لْمَانْزَهْ زَايْ چِيرْتَهْ دِي؟",
+      "en": "Where is the women's prayer area?"
+     },
+     "icon": "ic_women_prayer",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_006",
+     "text": {
+      "ar": "أَيْنَ أَجِدُ مَاءَ زَمْزَمَ؟",
+      "ps": "د زمزم اوبه چیرته پیدا کولی شم؟",
+      "ps_phonetic_ar": "دَ زَمْزَمْ أُوبَهْ چِيرْتَهْ بَيْدَا كَوَلِي شَمْ؟",
+      "en": "Where can I find Zamzam water?"
+     },
+     "icon": "ic_zamzam",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_009",
+     "text": {
+      "ar": "مَتَى تُقَامُ الصَّلَاةُ؟",
+      "ps": "د لمانځه اقامت کله کېږي؟",
+      "ps_phonetic_ar": "دَ لْمَانْزَهْ إِقَامَتْ كَلَهْ كِيژِي؟",
+      "en": "When is the iqamah for prayer?"
+     },
+     "icon": "ic_clock",
+     "is_favorite_default": false
+    }
+   ]
+  },
+  {
+   "id": "cat_umrah",
+   "title": {
+    "ar": "العمرة",
+    "ps": "عمره"
+   },
+   "icon": "ic_umrah",
+   "phrases": [
+    {
+     "id": "p_068",
+     "text": {
+      "ar": "أَيْنَ بِدَايَةُ الطَّوَافِ؟",
+      "ps": "د طواف پیل چیرته دی؟",
+      "en": "Where does the tawaf start?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_069",
+     "text": {
+      "ar": "أَيْنَ الْمَسْعَى؟",
+      "ps": "د سعيې ځای چیرته دی؟",
+      "en": "Where is the Mas'a (the place of sa'y)?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_070",
+     "text": {
+      "ar": "أَيْنَ الصَّفَا؟",
+      "ps": "صفا چیرته ده؟",
+      "en": "Where is Safa?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_071",
+     "text": {
+      "ar": "كَمْ شَوْطًا بَقِيَ؟",
+      "ps": "څو چکره پاتې دي؟",
+      "en": "How many rounds are left?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_072",
+     "text": {
+      "ar": "أَيْنَ عَرَبَاتُ الطَّوَافِ؟",
+      "ps": "د طواف ګاډۍ چیرته دي؟",
+      "en": "Where are the carts for tawaf?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_073",
+     "text": {
+      "ar": "أَيْنَ أَجِدُ حَلَّاقًا؟",
+      "ps": "نایي چیرته پیدا کولی شم؟",
+      "en": "Where can I find a barber?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_074",
+     "text": {
+      "ar": "كَيْفَ أَذْهَبُ إِلَى مَسْجِدِ عَائِشَةَ (التَّنْعِيمِ)؟",
+      "ps": "د عایشې (تنعیم) جومات ته څنګه لاړ شم؟",
+      "en": "How do I get to Aisha (Tan'im) Mosque?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    }
+   ],
+   "order": 2
+  },
+  {
+   "id": "cat_madinah",
+   "title": {
+    "ar": "المدينة المنورة",
+    "ps": "مدینه منوره"
+   },
+   "icon": "ic_madinah",
+   "phrases": [
+    {
+     "id": "p_075",
+     "text": {
+      "ar": "أَيْنَ الرَّوْضَةُ الشَّرِيفَةُ؟",
+      "ps": "روضه شریفه چیرته ده؟",
+      "en": "Where is the Rawdah?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_076",
+     "text": {
+      "ar": "كَيْفَ أَحْجِزُ مَوْعِدًا لِلرَّوْضَةِ؟",
+      "ps": "د روضې لپاره وخت څنګه واخلم؟",
+      "en": "How do I book an appointment for the Rawdah?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_077",
+     "text": {
+      "ar": "أَيْنَ مَكَانُ السَّلَامِ عَلَى النَّبِيِّ ﷺ؟",
+      "ps": "پر نبي کریم ﷺ د سلام ویلو ځای چیرته دی؟",
+      "en": "Where do I greet the Prophet ﷺ?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_078",
+     "text": {
+      "ar": "أَيْنَ بَابُ السَّلَامِ؟",
+      "ps": "باب السلام چیرته دی؟",
+      "en": "Where is Bab al-Salam (the Gate of Peace)?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_079",
+     "text": {
+      "ar": "أَيْنَ الْبَقِيعُ؟",
+      "ps": "د بقیع هدیره چیرته ده؟",
+      "en": "Where is Al-Baqi' cemetery?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_080",
+     "text": {
+      "ar": "كَيْفَ أَذْهَبُ إِلَى مَسْجِدِ قُبَاءَ؟",
+      "ps": "د قبا جومات ته څنګه لاړ شم؟",
+      "en": "How do I get to Quba Mosque?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_081",
+     "text": {
+      "ar": "كَيْفَ أَذْهَبُ إِلَى جَبَلِ أُحُدٍ؟",
+      "ps": "د احد غره ته څنګه لاړ شم؟",
+      "en": "How do I get to Mount Uhud?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    }
+   ],
+   "order": 3
+  },
+  {
+   "id": "cat_hajj",
+   "title": {
+    "ar": "الحج",
+    "ps": "حج"
+   },
+   "icon": "ic_hajj",
+   "phrases": [
+    {
+     "id": "p_082",
+     "text": {
+      "ar": "مَتَى نَتَحَرَّكُ إِلَى عَرَفَاتٍ؟",
+      "ps": "موږ کله عرفات ته روانېږو؟",
+      "en": "When do we leave for Arafat?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_083",
+     "text": {
+      "ar": "مَتَى نَتَحَرَّكُ إِلَى مُزْدَلِفَةَ؟",
+      "ps": "موږ کله مزدلفې ته روانېږو؟",
+      "en": "When do we leave for Muzdalifah?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_084",
+     "text": {
+      "ar": "أَيْنَ الْجَمَرَاتُ؟",
+      "ps": "جمرات چیرته دي؟",
+      "en": "Where are the Jamarat?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_085",
+     "text": {
+      "ar": "أَيْنَ مَسْجِدُ نَمِرَةَ؟",
+      "ps": "د نمرې جومات چیرته دی؟",
+      "en": "Where is Namirah Mosque?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_086",
+     "text": {
+      "ar": "أَيْنَ أَشْتَرِي صَكَّ الْهَدْيِ؟",
+      "ps": "د قربانۍ ټکټ چیرته واخلم؟",
+      "en": "Where can I buy a sacrifice (hady) voucher?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_087",
+     "text": {
+      "ar": "أَحْتَاجُ ظِلًّا وَمَاءً، الْحَرُّ شَدِيدٌ.",
+      "ps": "زه سیوري او اوبو ته اړتیا لرم، ګرمي ډېره زیاته ده.",
+      "en": "I need shade and water. The heat is severe."
+     },
+     "icon": "",
+     "is_favorite_default": false
+    }
+   ],
+   "order": 4
+  },
+  {
+   "id": "cat_health",
+   "title": {
+    "ar": "الصحة والطوارئ",
+    "ps": "روغتیا او بیړنۍ مرستې"
+   },
+   "icon": "ic_medical",
+   "order": 5,
+   "phrases": [
+    {
+     "id": "p_012",
+     "text": {
+      "ar": "أَنَا مَرِيضٌ، أَحْتَاجُ إِلَى طَبِيبٍ.",
+      "ps": "زه ناروغ یم، ډاکټر ته اړتیا لرم.",
+      "ps_phonetic_ar": "زَهْ نَارُوغْ يَمْ، دَاكْټَرْ تَهْ أَرْتِيَا لَرَمْ.",
+      "en": "I am sick. I need a doctor."
+     },
+     "icon": "ic_doctor",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_013",
+     "text": {
+      "ar": "أَشْعُرُ بِدُوَارٍ وَتَعَبٍ شَدِيدٍ.",
+      "ps": "زما سر ګرځي او ډېر ستړی یم.",
+      "ps_phonetic_ar": "زَمَا سَرْ گَرْزِي أَوْ دِيرْ سْتَرِي يَمْ.",
+      "en": "I feel dizzy and very tired."
+     },
+     "icon": "ic_dizzy",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_014",
+     "text": {
+      "ar": "عِنْدِي أَلَمٌ فِي صَدْرِي.",
+      "ps": "زما په سینه کې درد دی.",
+      "ps_phonetic_ar": "زَمَا پَهْ سِينَهْ كِي دَرْدْ دِي.",
+      "en": "I have pain in my chest."
+     },
+     "icon": "ic_chest_pain",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_015",
+     "text": {
+      "ar": "أَيْنَ أَقْرَبُ مُسْتَشْفًى؟",
+      "ps": "نږدې روغتون چیرته دی؟",
+      "ps_phonetic_ar": "نِژْدِي رُوغْتُونْ چِيرْتَهْ دِي؟",
+      "en": "Where is the nearest hospital?"
+     },
+     "icon": "ic_hospital",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_016",
+     "text": {
+      "ar": "أَيْنَ الصَّيْدَلِيَّةُ؟",
+      "ps": "درملتون چیرته دی؟",
+      "ps_phonetic_ar": "دَرْمَلْتُونْ چِيرْتَهْ دِي؟",
+      "en": "Where is the pharmacy?"
+     },
+     "icon": "ic_pharmacy",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_017",
+     "text": {
+      "ar": "أَحْتَاجُ إِلَى هَذَا الدَّوَاءِ.",
+      "ps": "زه دغو درملو ته اړتیا لرم.",
+      "ps_phonetic_ar": "زَهْ دَغُو دَرْمَلُو تَهْ أَرْتِيَا لَرَمْ.",
+      "en": "I need this medicine."
+     },
+     "icon": "ic_medicine",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_018",
+     "text": {
+      "ar": "عِنْدِي مَرَضُ السُّكَّرِيِّ.",
+      "ps": "زه د شکر ناروغي لرم.",
+      "ps_phonetic_ar": "زَهْ دَ شَكَرْ نَارُوغِي لَرَمْ.",
+      "en": "I have diabetes."
+     },
+     "icon": "ic_diabetes",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_019",
+     "text": {
+      "ar": "عِنْدِي ارْتِفَاعُ ضَغْطِ الدَّمِ.",
+      "ps": "زما د وینې فشار لوړ دی.",
+      "ps_phonetic_ar": "زَمَا دَ وِينِي فِشَارْ لُوړْ دِي.",
+      "en": "I have high blood pressure."
+     },
+     "icon": "ic_blood_pressure",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_020",
+     "text": {
+      "ar": "اتَّصِلْ بِالْإِسْعَافِ، مِنْ فَضْلِكَ.",
+      "ps": "مهرباني وکړئ امبولانس ته زنګ ووهئ.",
+      "ps_phonetic_ar": "مِهْرَبَانِي وُكْڑِي أَمْبُولَانْسْ تَهْ زَنْگْ وُوَهُئِ.",
+      "en": "Please call an ambulance."
+     },
+     "icon": "ic_ambulance",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_021",
+     "text": {
+      "ar": "أَنَا تَائِهٌ، سَاعِدْنِي.",
+      "ps": "زه ورک شوی یم، ما سره مرسته وکړئ.",
+      "ps_phonetic_ar": "زَهْ وَرَكْ شَوِي يَمْ، مَا سَرَهْ مَرَسْتَهْ وُكْڑِي.",
+      "en": "I am lost. Please help me."
+     },
+     "icon": "ic_help",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_022",
+     "text": {
+      "ar": "اتَّصِلْ بِمُشْرِفِي، مِنْ فَضْلِكَ.",
+      "ps": "مهرباني وکړئ زما مشر ته زنګ ووهئ.",
+      "ps_phonetic_ar": "مِهْرَبَانِي وُكْڑِي زَمَا مِشَرْ تَهْ زَنْگْ وُوَهُئِ.",
+      "en": "Please call my supervisor."
+     },
+     "icon": "ic_call_supervisor",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_007",
+     "text": {
+      "ar": "أُرِيدُ كُرْسِيًّا مُتَحَرِّكًا.",
+      "ps": "زه یو ویلچیر غواړم.",
+      "ps_phonetic_ar": "زَهْ يُو وِيلْچِيرْ غْوَارَمْ",
+      "en": "I need a wheelchair."
+     },
+     "icon": "ic_wheelchair",
+     "is_favorite_default": true
+    }
+   ]
+  },
+  {
+   "id": "cat_transport",
+   "title": {
+    "ar": "الطريق والسكن",
+    "ps": "لاره او استوګنځی"
+   },
+   "icon": "ic_hotel",
+   "order": 6,
+   "phrases": [
+    {
+     "id": "p_023",
+     "text": {
+      "ar": "أَيْنَ مَوْقِفُ الْحَافِلَاتِ (الْبَاصَاتِ)؟",
+      "ps": "د بسونو تمځای چیرته دی؟",
+      "ps_phonetic_ar": "دَ بَسُونُو تَمْزَايْ چِيرْتَهْ دِي؟",
+      "en": "Where is the bus stop?"
+     },
+     "icon": "ic_bus_stop",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_024",
+     "text": {
+      "ar": "هَلْ هَذِهِ الْحَافِلَةُ تَذْهَبُ إِلَى مِنًى؟",
+      "ps": "ایا دا بس منی ته ځي؟",
+      "ps_phonetic_ar": "آيَا دَا بَسْ مِنَى تَهْ زِي؟",
+      "en": "Does this bus go to Mina?"
+     },
+     "icon": "ic_bus",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_063",
+     "text": {
+      "ar": "هَلْ هَذِهِ الْحَافِلَةُ تَذْهَبُ إِلَى عَرَفَاتٍ؟",
+      "ps": "ایا دا بس عرفات ته ځي؟",
+      "ps_phonetic_ar": "آيَا دَا بَسْ عَرَفَاتْ تَهْ زِي؟",
+      "en": "Does this bus go to Arafat?"
+     },
+     "icon": "ic_bus",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_025",
+     "text": {
+      "ar": "أَيْنَ مُخَيَّمُ حَمْلَتِنَا؟",
+      "ps": "زموږ د کمپ خېمې چیرته دي؟",
+      "ps_phonetic_ar": "زَمُوژْ دَ كَمْپْ خِيمِي چِيرْتَهْ دِي؟",
+      "en": "Where is our Hajj group's camp?"
+     },
+     "icon": "ic_tent",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_026",
+     "text": {
+      "ar": "أَضَعْتُ طَرِيقِي إِلَى الْفُنْدُقِ.",
+      "ps": "د هوټل لاره رانه ورکه شوې ده.",
+      "ps_phonetic_ar": "دَ هُوتَلْ لَارَهْ رَانَهْ وَرَكَهْ شَوِي دَهْ.",
+      "en": "I have lost my way to the hotel."
+     },
+     "icon": "ic_lost_hotel",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_027",
+     "text": {
+      "ar": "أَوْصِلْنِي إِلَى هَذَا الْعُنْوَانِ، مِنْ فَضْلِكَ.",
+      "ps": "مهرباني وکړئ ما دې پته (آدرس) ته ورسوئ.",
+      "ps_phonetic_ar": "مِهْرَبَانِي وُكْڑِي مَا دِي پَتَهْ (آدْرَسْ) تَهْ وَرْسَوُئِ.",
+      "en": "Please take me to this address."
+     },
+     "icon": "ic_location",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_028",
+     "text": {
+      "ar": "أَيْنَ مَحَطَّةُ الْقِطَارِ؟",
+      "ps": "د اورګاډي تمځای چیرته دی؟",
+      "ps_phonetic_ar": "دَ أُورْگَادِي تَمْزَايْ چِيرْتَهْ دِي؟",
+      "en": "Where is the train station?"
+     },
+     "icon": "ic_train",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_029",
+     "text": {
+      "ar": "كَمِ الْأُجْرَةُ إِلَى هَذَا الْمَكَانِ؟",
+      "ps": "دغه ځای ته کرایه څومره ده؟",
+      "ps_phonetic_ar": "دَغَهْ زَايْ تَهْ كِرَايَهْ تْسُومْرَهْ دَهْ؟",
+      "en": "How much is the fare to this place?"
+     },
+     "icon": "ic_taxi_price",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_030",
+     "text": {
+      "ar": "تَوَقَّفْ هُنَا، مِنْ فَضْلِكَ.",
+      "ps": "مهرباني وکړئ دلته ودرېږئ.",
+      "ps_phonetic_ar": "مِهْرَبَانِي وُكْڑِي دِلْتَهْ وَدْرِيژُئِ.",
+      "en": "Please stop here."
+     },
+     "icon": "ic_stop",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_031",
+     "text": {
+      "ar": "أُرِيدُ مِفْتَاحَ غُرْفَتِي.",
+      "ps": "زه د خپلې خونې کیلي غواړم.",
+      "ps_phonetic_ar": "زَهْ دَ خْپِلِي خُونِي كِيلِي غْوَارَمْ.",
+      "en": "I want my room key."
+     },
+     "icon": "ic_key",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_032",
+     "text": {
+      "ar": "الْغُرْفَةُ رَقْمُ (...).",
+      "ps": "د خونې شمېره (...) ده.",
+      "ps_phonetic_ar": "دَ خُونِي شْمِيرَهْ (...) دَهْ.",
+      "en": "My room number is (...)."
+     },
+     "icon": "ic_room_number",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_008",
+     "text": {
+      "ar": "أَضَعْتُ أَصْحَابِي.",
+      "ps": "زما ملګري رانه ورک شوي دي.",
+      "ps_phonetic_ar": "زَمَا مَلْگِرِي رَانَهْ وَرَكْ شَوِي دِي",
+      "en": "I have lost my companions."
+     },
+     "icon": "ic_lost_group",
+     "is_favorite_default": true
+    },
+    {
+     "id": "p_011",
+     "text": {
+      "ar": "دُلَّنِي عَلَى سَكَنِي.",
+      "ps": "ما ته زما د استوګنځي لاره وښایه.",
+      "ps_phonetic_ar": "مَا تَهْ زَمَا دَ اسْتُگَنْزِي لَارَهْ وَخَايَهْ",
+      "en": "Please guide me to my accommodation."
+     },
+     "icon": "ic_direction",
+     "is_favorite_default": true
+    }
+   ]
+  },
+  {
+   "id": "cat_places",
+   "title": {
+    "ar": "الأماكن والطوارئ",
+    "ps": "ځایونه او بیړني حالات"
+   },
+   "icon": "ic_places",
+   "phrases": [
+    {
+     "id": "p_088",
+     "text": {
+      "ar": "أَيْنَ بَابُ رَقْمِ (...)؟",
+      "ps": "(...) شمېره دروازه چیرته ده؟",
+      "en": "Where is gate number (...)?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_089",
+     "text": {
+      "ar": "أَيْنَ أَقْرَبُ مَخْرَجٍ؟",
+      "ps": "نږدې د وتلو لاره چیرته ده؟",
+      "en": "Where is the nearest exit?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_090",
+     "text": {
+      "ar": "أَيْنَ الْمِصْعَدُ؟",
+      "ps": "لفټ چیرته دی؟",
+      "en": "Where is the elevator?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_091",
+     "text": {
+      "ar": "أَيْنَ الطَّرِيقُ إِلَى السَّطْحِ؟",
+      "ps": "چت ته لاره چیرته ده؟",
+      "en": "How do I get to the roof?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_092",
+     "text": {
+      "ar": "ضَاعَ طِفْلِي.",
+      "ps": "زما ماشوم رانه ورک شوی دی.",
+      "en": "My child is lost."
+     },
+     "icon": "",
+     "is_favorite_default": true
+    }
+   ],
+   "order": 7
+  },
+  {
+   "id": "cat_food",
+   "title": {
+    "ar": "الطعام والتسوق",
+    "ps": "خواړه او پیرود"
+   },
+   "icon": "ic_food",
+   "order": 8,
+   "phrases": [
+    {
+     "id": "p_033",
+     "text": {
+      "ar": "أَيْنَ أَقْرَبُ مَطْعَمٍ؟",
+      "ps": "نږدې رسټورانټ چیرته دی؟",
+      "ps_phonetic_ar": "نِژْدِي رِسْتُورَانْتْ چِيرْتَهْ دِي؟",
+      "en": "Where is the nearest restaurant?"
+     },
+     "icon": "ic_restaurant",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_034",
+     "text": {
+      "ar": "أَيْنَ أَجِدُ طَعَامًا أَفْغَانِيًّا؟",
+      "ps": "افغاني خواړه چیرته پیدا کولی شم؟",
+      "ps_phonetic_ar": "أَفْغَانِي خْوَارَهْ چِيرْتَهْ بَيْدَا كَوَلِي شَمْ؟",
+      "en": "Where can I find Afghan food?"
+     },
+     "icon": "ic_afghan_food",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_035",
+     "text": {
+      "ar": "أَيْنَ أَقْرَبُ بَقَّالَةٍ (سُوبَرْمَارْكِت)؟",
+      "ps": "نږدې دوکان چیرته دی؟",
+      "ps_phonetic_ar": "نِژْدِي دُوكَانْ چِيرْتَهْ دِي؟",
+      "en": "Where is the nearest grocery store (supermarket)?"
+     },
+     "icon": "ic_store",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_036",
+     "text": {
+      "ar": "بِكَمْ هَذَا؟",
+      "ps": "د دې بیه څومره ده؟",
+      "ps_phonetic_ar": "دَ دِي بَيَهْ تْسُومْرَهْ دَهْ؟",
+      "en": "How much is this?"
+     },
+     "icon": "ic_price_tag",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_037",
+     "text": {
+      "ar": "هَلْ يُوجَدُ تَخْفِيضٌ؟",
+      "ps": "ایا یو څه کمولی شئ؟",
+      "ps_phonetic_ar": "آيَا يُو تْسَهْ كَمَوَلِي شُئِ؟",
+      "en": "Is there a discount?"
+     },
+     "icon": "ic_discount",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_038",
+     "text": {
+      "ar": "هَذَا غَالٍ جِدًّا.",
+      "ps": "دا ډېر ګران دی.",
+      "ps_phonetic_ar": "دَا دِيرْ گْرَانْ دِي.",
+      "en": "This is very expensive."
+     },
+     "icon": "ic_expensive",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_039",
+     "text": {
+      "ar": "أُرِيدُ مَاءً بَارِدًا.",
+      "ps": "زه یخې اوبه غواړم.",
+      "ps_phonetic_ar": "زَهْ يَخِي أُوبَهْ غْوَارَمْ.",
+      "en": "I want cold water."
+     },
+     "icon": "ic_water",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_040",
+     "text": {
+      "ar": "أُرِيدُ شَايًا، مِنْ فَضْلِكَ.",
+      "ps": "مهرباني وکړئ ماته چای راکړئ.",
+      "ps_phonetic_ar": "مِهْرَبَانِي وُكْڑِي مَا تَهْ چَايْ رَاكْڑِي.",
+      "en": "I would like tea, please."
+     },
+     "icon": "ic_tea",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_041",
+     "text": {
+      "ar": "أُرِيدُ أُرُزًّا وَدَجَاجًا.",
+      "ps": "زه وریجې او چرګ غواړم.",
+      "ps_phonetic_ar": "زَهْ وَرِيجِي أَوْ چَرْگْ غْوَارَمْ.",
+      "en": "I want rice and chicken."
+     },
+     "icon": "ic_rice_meat",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_064",
+     "text": {
+      "ar": "أُرِيدُ أُرُزًّا وَلَحْمًا.",
+      "ps": "زه وریجې او غوښه غواړم.",
+      "ps_phonetic_ar": "زَهْ وَرِيجِي أَوْ غْوَخَهْ غْوَارَمْ.",
+      "en": "I want rice and meat."
+     },
+     "icon": "ic_rice_meat",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_042",
+     "text": {
+      "ar": "أُرِيدُ خُبْزًا.",
+      "ps": "زه ډوډۍ غواړم.",
+      "ps_phonetic_ar": "زَهْ دُودِي غْوَارَمْ.",
+      "en": "I want bread."
+     },
+     "icon": "ic_bread",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_043",
+     "text": {
+      "ar": "أَيْنَ أَجِدُ شَرِيحَةَ اتِّصَالٍ؟",
+      "ps": "سیمکارت چیرته پیدا کولی شم؟",
+      "ps_phonetic_ar": "سِيمْكَارْتْ چِيرْتَهْ بَيْدَا كَوَلِي شَمْ؟",
+      "en": "Where can I find a SIM card?"
+     },
+     "icon": "ic_sim",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_044",
+     "text": {
+      "ar": "أُرِيدُ شَاحِنَ جَوَّالٍ.",
+      "ps": "زه د موبایل چارجر غواړم.",
+      "ps_phonetic_ar": "زَهْ دَ مُوبَايِلْ چَارْجَرْ غْوَارَمْ.",
+      "en": "I want a mobile phone charger."
+     },
+     "icon": "ic_charger",
+     "is_favorite_default": false
+    }
+   ]
+  },
+  {
+   "id": "cat_services",
+   "title": {
+    "ar": "الأوراق والخدمات",
+    "ps": "اسناد او خدمات"
+   },
+   "icon": "ic_passport",
+   "order": 9,
+   "phrases": [
+    {
+     "id": "p_010",
+     "text": {
+      "ar": "أَيْنَ مَكْتَبُ الْمَفْقُودَاتِ؟",
+      "ps": "د ورکو شویو شیانو دفتر چیرته دی؟",
+      "ps_phonetic_ar": "دَ وَرْكُو شَوِيُو شَيَانُو دَفْتَرْ چِيرْتَهْ دِي؟",
+      "en": "Where is the lost and found office?"
+     },
+     "icon": "ic_lost_found",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_045",
+     "text": {
+      "ar": "أَضَعْتُ جَوَازَ سَفَرِي.",
+      "ps": "زما پاسپورټ رانه ورک شوی دی.",
+      "ps_phonetic_ar": "زَمَا پَاسْپُورْتْ رَانَهْ وَرَكْ شَوِي دِي.",
+      "en": "I have lost my passport."
+     },
+     "icon": "ic_lost_passport",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_046",
+     "text": {
+      "ar": "أَضَعْتُ مَحْفَظَتِي.",
+      "ps": "زما بټوه رانه ورکه شوې ده.",
+      "ps_phonetic_ar": "زَمَا بَتْوَهْ رَانَهْ وَرَكَهْ شَوِي دَهْ.",
+      "en": "I have lost my wallet."
+     },
+     "icon": "ic_wallet",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_065",
+     "text": {
+      "ar": "أَضَعْتُ بَطَاقَتِي.",
+      "ps": "زما کارت رانه ورک شوی دی.",
+      "ps_phonetic_ar": "زَمَا كَارْتْ رَانَهْ وَرَكْ شَوِي دِي.",
+      "en": "I have lost my card."
+     },
+     "icon": "ic_wallet",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_047",
+     "text": {
+      "ar": "أَيْنَ مَكْتَبُ الْبَعْثَةِ الْأَفْغَانِيَّةِ؟",
+      "ps": "د افغانستان د حج د بعثې دفتر چیرته دی؟",
+      "ps_phonetic_ar": "دَ أَفْغَانِسْتَانْ دَ حَجْ دَ بَعْثِي دَفْتَرْ چِيرْتَهْ دِي؟",
+      "en": "Where is the Afghan Hajj mission office?"
+     },
+     "icon": "ic_office",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_048",
+     "text": {
+      "ar": "أَيْنَ الصَّرَّافُ الْآلِيُّ (ATM)؟",
+      "ps": "د پیسو د ایستلو ماشین (اې ټي ایم) چیرته دی؟",
+      "ps_phonetic_ar": "دَ پَيْسُو دَ إِيسْتَلُو مَاشِينْ (إِي تِي إِيمْ) چِيرْتَهْ دِي؟",
+      "en": "Where is the ATM?"
+     },
+     "icon": "ic_atm",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_049",
+     "text": {
+      "ar": "أَيْنَ مَحَلُّ صِرَافَةِ الْعُمْلَاتِ؟",
+      "ps": "د پیسو د بدلولو ځای (صرافي) چیرته دی؟",
+      "ps_phonetic_ar": "دَ پَيْسُو دَ بَدَلَوَلُو زَايْ (صَرَّافِي) چِيرْتَهْ دِي؟",
+      "en": "Where is the currency exchange office?"
+     },
+     "icon": "ic_exchange",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_050",
+     "text": {
+      "ar": "هَلْ يَتَحَدَّثُ أَحَدٌ هُنَا الْبَشْتُو؟",
+      "ps": "ایا دلته څوک په پښتو پوهیږي؟",
+      "ps_phonetic_ar": "آيَا دِلْتَهْ تْسُوكْ پَهْ پَخْتُو پُوهِيژِي؟",
+      "en": "Does anyone here speak Pashto?"
+     },
+     "icon": "ic_translate",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_051",
+     "text": {
+      "ar": "هَلْ يُوجَدُ إِنْتَرْنِت (وَايْ فَايْ)؟",
+      "ps": "ایا دلته انټرنیټ (وایفای) شته؟",
+      "ps_phonetic_ar": "آيَا دِلْتَهْ إِنْتَرْنِيتْ (وَايْفَايْ) شْتَهْ؟",
+      "en": "Is there internet (Wi-Fi) here?"
+     },
+     "icon": "ic_wifi",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_052",
+     "text": {
+      "ar": "أَيْنَ أَقْرَبُ مَرْكَزِ شُرْطَةٍ؟",
+      "ps": "نږدې د پولیسو مرکز چیرته دی؟",
+      "ps_phonetic_ar": "نِژْدِي دَ پُولِيسُو مَرْكَزْ چِيرْتَهْ دِي؟",
+      "en": "Where is the nearest police station?"
+     },
+     "icon": "ic_police",
+     "is_favorite_default": false
+    }
+   ]
+  },
+  {
+   "id": "cat_work",
+   "title": {
+    "ar": "العمل والإقامة",
+    "ps": "کار او اقامه"
+   },
+   "icon": "ic_work",
+   "phrases": [
+    {
+     "id": "p_093",
+     "text": {
+      "ar": "أَيْنَ مَكْتَبُ الْجَوَازَاتِ؟",
+      "ps": "د جوازاتو دفتر چیرته دی؟",
+      "en": "Where is the passports (Jawazat) office?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_094",
+     "text": {
+      "ar": "أُرِيدُ تَجْدِيدَ الْإِقَامَةِ.",
+      "ps": "زه غواړم خپله اقامه نوې کړم.",
+      "en": "I want to renew my residence permit (iqama)."
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_095",
+     "text": {
+      "ar": "أَيْنَ مَكْتَبُ الْعَمَلِ؟",
+      "ps": "د کار دفتر چیرته دی؟",
+      "en": "Where is the labour office?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_096",
+     "text": {
+      "ar": "أُرِيدُ أَنْ أُكَلِّمَ صَاحِبَ الْعَمَلِ.",
+      "ps": "زه غواړم د کار له مالک سره خبرې وکړم.",
+      "en": "I want to speak to my employer."
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_097",
+     "text": {
+      "ar": "لَمْ أَسْتَلِمْ رَاتِبِي.",
+      "ps": "ما خپل معاش نه دی ترلاسه کړی.",
+      "en": "I have not received my salary."
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_098",
+     "text": {
+      "ar": "مَتَى يَبْدَأُ الدَّوَامُ؟",
+      "ps": "د کار وخت کله پیلېږي؟",
+      "en": "When does the work shift start?"
+     },
+     "icon": "",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_099",
+     "text": {
+      "ar": "أَنَا أَبْحَثُ عَنْ عَمَلٍ.",
+      "ps": "زه د کار په لټه کې یم.",
+      "en": "I am looking for work."
+     },
+     "icon": "",
+     "is_favorite_default": false
+    }
+   ],
+   "order": 10
+  },
+  {
+   "id": "cat_quick",
+   "title": {
+    "ar": "عبارات سريعة",
+    "ps": "چټکې جملې"
+   },
+   "icon": "ic_chat",
+   "order": 11,
+   "phrases": [
+    {
+     "id": "p_053",
+     "text": {
+      "ar": "السَّلَامُ عَلَيْكُمْ.",
+      "ps": "السلام علیکم.",
+      "ps_phonetic_ar": "السَّلَامُ عَلَيْكُمْ.",
+      "en": "Assalamu alaikum (peace be upon you)."
+     },
+     "icon": "ic_greeting",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_054",
+     "text": {
+      "ar": "شُكْرًا.",
+      "ps": "مننه.",
+      "ps_phonetic_ar": "مَنَنَهْ.",
+      "en": "Thank you."
+     },
+     "icon": "ic_thanks",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_066",
+     "text": {
+      "ar": "جَزَاكَ اللَّهُ خَيْرًا.",
+      "ps": "خدای دې خیر درکړي.",
+      "ps_phonetic_ar": "خُدَايْ دِي خَيْرْ دَرْكْڑِي.",
+      "en": "May Allah reward you with good."
+     },
+     "icon": "ic_thanks",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_055",
+     "text": {
+      "ar": "مِنْ فَضْلِكَ، سَاعِدْنِي.",
+      "ps": "مهرباني وکړئ، ما سره مرسته وکړئ.",
+      "ps_phonetic_ar": "مِهْرَبَانِي وُكْڑِي، مَا سَرَهْ مَرَسْتَهْ وُكْڑِي.",
+      "en": "Please help me."
+     },
+     "icon": "ic_help_hand",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_056",
+     "text": {
+      "ar": "أَنَا لَا أَتَحَدَّثُ الْعَرَبِيَّةَ.",
+      "ps": "زه په عربي نه پوهیږم.",
+      "ps_phonetic_ar": "زَهْ پَهْ عَرَبِي نَهْ پُوهِيژَمْ.",
+      "en": "I do not speak Arabic."
+     },
+     "icon": "ic_no_arabic",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_057",
+     "text": {
+      "ar": "لَا أَفْهَمُ، تَكَلَّمْ بِبُطْءٍ.",
+      "ps": "نه پوهیږم، لږ کرار خبرې وکړئ.",
+      "ps_phonetic_ar": "نَهْ پُوهِيژَمْ، لَژْ كَرَارْ خَبَرِي وُكْڑِي.",
+      "en": "I don't understand. Please speak slowly."
+     },
+     "icon": "ic_speak_slowly",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_058",
+     "text": {
+      "ar": "نَعَمْ.",
+      "ps": "هو.",
+      "ps_phonetic_ar": "هُو.",
+      "en": "Yes."
+     },
+     "icon": "ic_yes_no",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_067",
+     "text": {
+      "ar": "لَا.",
+      "ps": "نه.",
+      "ps_phonetic_ar": "نَهْ.",
+      "en": "No."
+     },
+     "icon": "ic_yes_no",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_059",
+     "text": {
+      "ar": "انْتَظِرْ قَلِيلًا، مِنْ فَضْلِكَ.",
+      "ps": "مهرباني وکړئ لږ انتظار وکړئ.",
+      "ps_phonetic_ar": "مِهْرَبَانِي وُكْڑِي لَژْ إِنْتِظَارْ وُكْڑِي.",
+      "en": "Please wait a little."
+     },
+     "icon": "ic_wait",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_060",
+     "text": {
+      "ar": "أَيْنَ (...)؟",
+      "ps": "(...) چیرته دی؟",
+      "ps_phonetic_ar": "(...) چِيرْتَهْ دِي؟",
+      "en": "Where is (...)?"
+     },
+     "icon": "ic_where",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_061",
+     "text": {
+      "ar": "تَفَضَّلْ.",
+      "ps": "بسم الله",
+      "ps_phonetic_ar": "بِسْمِ اللهْ",
+      "en": "Please, go ahead."
+     },
+     "icon": "ic_welcome",
+     "is_favorite_default": false
+    },
+    {
+     "id": "p_062",
+     "text": {
+      "ar": "عَفْوًا، لَا مُشْكِلَةَ.",
+      "ps": "هیڅ خبره نه ده.",
+      "ps_phonetic_ar": "هِيتْسْ خَبَرَهْ نَهْ دَهْ.",
+      "en": "You're welcome, no problem."
+     },
+     "icon": "ic_no_problem",
+     "is_favorite_default": false
+    }
+   ]
+  }
+ ]
+}
