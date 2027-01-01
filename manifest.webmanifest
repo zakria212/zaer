@@ -1,0 +1,17 @@
+{
+  "name": "زائر",
+  "short_name": "زائر",
+  "description": "عبارات عربية للحاج والمعتمر والزائر والمقيم، بالبشتو والإنجليزية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F5E6",
+  "theme_color": "#02343F",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
