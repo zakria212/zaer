@@ -1,9 +1,9 @@
 /* عامل الخدمة لتطبيق «زائر»: يحفظ ملفات التطبيق في الجوال بعد أول فتح،
    فيعمل التطبيق بعدها دون إنترنت. غيّر رقم النسخة كلما عدّلت ملفًا ليُحدَّث المحفوظ. */
-const CACHE = 'zaer-v2';
+const CACHE = 'zaer-v3';
 const FILES = [
   './', 'index.html', 'data.json', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
+  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/zakaria.svg',
   'fonts/estedad-medium.woff2',
   'fonts/estedad-extrabold.woff2', 'fonts/estedad-black.woff2'
 ];

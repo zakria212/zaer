@@ -8,7 +8,7 @@
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>زائر</title>
-<meta name="claude:search" content="«زائر»: دليل جيب للحاج والمعتمر وزائر المدينة والمقيم الذي يتكلم البشتو: نحو مئة جملة في أحد عشر قسمًا (الحرم، العمرة، المدينة، الحج، الصحة، الطريق والسكن، الأماكن، الطعام، الأوراق، العمل والإقامة، عبارات سريعة)، تظهر كل جملة عربية بخط كبير يُريها لمن أمامه مع معناها بالبشتو وزر يقرؤها بصوت عربي. فيه بطاقة طوارئ يحفظ فيها بياناته على جواله، ورقما الطوارئ، وردود جاهزة يلمسها العربي. مع سطر إنجليزي تحت كل جملة. واجهة بطاقات بتدرجات البترولي والنعناعي والكريمي والطيني، بوضع فاتح وداكن.">
+<meta name="claude:search" content="«زائر»: دليل جيب للحاج والمعتمر وزائر المدينة الذي يتكلم البشتو: نحو تسعين جملة في عشرة أقسام، تظهر كل جملة عربية بخط كبير يُريها لمن أمامه مع معناها بالبشتو والإنجليزية وزر يقرؤها بصوت عربي. فيه بطاقة طوارئ تُحفظ على الجوال وحده، ورقما الطوارئ، وردود جاهزة يلمسها العربي. بوضع فاتح وداكن.">
 <style>
 /* ================= الخطوط =================
    «استعداد» (Estedad، رخصة OFL مجانية) للعربية والبشتو والأزرار، لأنه يحوي حروف البشتو كلها.
@@ -169,6 +169,41 @@ dialog::backdrop{background:rgba(1,28,35,.55)}
 #ansNum:empty{display:none}
 .private{color:var(--soft);font-size:14px;text-align:center;margin:10px 0 0}
 .dlg{max-height:86dvh;overflow:auto}
+/* إصلاحات ١ يناير */
+#bigEn{color:var(--ink);font-size:clamp(18px,5vw,23px);font-weight:700}
+.rows .e{font-size:14px;opacity:1}
+.grid>.tile:last-child:nth-child(odd){grid-column:1/-1;min-height:120px}
+#bigAr,.hello p,.tile b,.hero b{text-wrap:balance}
+.rows .t,.rows .a,#bigPs,.ecard p{text-wrap:pretty}
+/* التكبير داخل الصفحة: يبقى ولو رفض المتصفح ملء الشاشة */
+.zoomClose{display:none}
+#show.zoom .top,#show.zoom .fill,#show.zoom .nav,#show.zoom .acts,#show.zoom #voiceNote,#show.zoom #bigPs,#show.zoom #bigEn,#show.zoom .orn{display:none}
+#show.zoom{padding:10px}
+#show.zoom .stage{min-height:calc(100dvh - 20px);border-radius:22px}
+#show.zoom .zoomClose{display:grid;position:fixed;top:16px;inset-inline-start:16px;z-index:5;width:56px;height:56px}
+/* حذف البطاقة */
+.wipe{width:100%;min-height:52px;border-radius:18px;margin-top:10px;border:2px solid var(--clay);color:var(--clay);font-weight:900;font-size:17px}
+.saved.err{color:var(--clay);font-weight:800}
+/* المطور والتواصل */
+.logo{display:inline-block;background:currentColor;-webkit-mask:url(icons/zakaria.svg) center/contain no-repeat;mask:url(icons/zakaria.svg) center/contain no-repeat}
+.dev{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px auto 4px;padding:8px 16px;border-radius:99px;color:var(--soft);font-size:15px;border:1px solid var(--line);background:var(--glass)}
+.dev .logo{width:34px;height:25px;color:var(--ink)}
+.dev b{color:var(--ink)}
+.devCard{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 18px;margin-bottom:14px;text-align:center}
+.devCard .logo{width:120px;height:86px}
+.devCard b{font-size:24px;font-weight:900}
+.contacts{display:grid;gap:12px}
+.contacts a{display:flex;align-items:center;gap:12px;min-height:64px;padding:12px 16px;border-radius:20px;text-decoration:none;color:var(--ink);background:var(--glass);border:1px solid var(--line);box-shadow:var(--shadow);font-size:18px;font-weight:800}
+.contacts .ci{width:40px;height:40px;flex:none}
+.contacts a small{display:block;color:var(--soft);font-size:14px;font-weight:600}
+/* إرشاد التثبيت */
+#install{display:none;align-items:center;gap:12px;padding:12px 14px;margin:0 0 14px;border-radius:20px;background:var(--glass);border:1px solid var(--line);box-shadow:var(--shadow)}
+#install.on{display:flex}
+#install img{width:44px;height:44px;border-radius:12px;flex:none}
+#install b{display:block;font-size:17px;line-height:1.4}
+#install small{display:block;color:var(--soft);font-size:14px;line-height:1.5}
+#install .do{flex:none;min-height:44px;padding:0 16px;border-radius:14px;font-weight:900}
+#install .x{flex:none;width:44px;color:var(--soft);font-size:22px}
 </style>
 </head>
 <body>
@@ -179,13 +214,30 @@ dialog::backdrop{background:rgba(1,28,35,.55)}
   <div class="hello">
     <button class="round" type="button" id="mode" aria-label="رڼا او تیاره"></button>
     <h1 class="ar">زائر</h1>
-    <p class="ar">عباراتٌ عربية للحاج والمعتمر والزائر والمقيم</p>
-    <p>د حج، عمرې او زیارت کوونکو او په سعودي کې اوسېدونکو لپاره عربي خبرې</p>
+    <p class="ar">عباراتٌ عربية للحاج والمعتمر والزائر</p>
+    <p>د حج، عمرې او زیارت کوونکو لپاره عربي خبرې</p>
   </div>
   <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gq" type="search" placeholder="لټون: پښتو، عربي، English" autocomplete="off" aria-label="لټون"></label>
   <ul class="rows" id="results"></ul>
+  <div id="install" role="region" aria-label="نصب">
+    <img src="icons/icon-192.png" alt="">
+    <div style="flex:1"><b>زائر په خپل موبایل کې نصب کړئ</b><small id="instHow"></small></div>
+    <button type="button" class="do g-pet" id="instDo" hidden>نصب کړئ</button>
+    <button type="button" class="x" id="instX" aria-label="بند کړئ">✕</button>
+  </div>
   <div id="tiles"><p class="note">...</p></div>
   <p class="note">جمله وټاکئ او موبایل هغه چا ته وښایئ چې مخې ته مو ولاړ دی</p>
+  <button type="button" class="dev" data-go="contact"><span class="logo" aria-hidden="true"></span><span class="ar">المطور: <b>زكريا إسماعيل</b> · تواصل معي</span></button>
+</section>
+
+<!-- ============ تواصل معي ============ -->
+<section id="contact" class="view">
+  <div class="top">
+    <button class="round" type="button" data-back aria-label="شاته"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    <h2 class="ar">تواصل معي</h2><span></span>
+  </div>
+  <div class="card devCard g-sand"><span class="logo" aria-hidden="true"></span><small class="ar">المطور</small><b class="ar">زكريا إسماعيل</b></div>
+  <div class="contacts" id="contacts"></div>
 </section>
 
 <!-- ============ الشاشة 2: قائمة الجمل ============ -->
@@ -206,6 +258,7 @@ dialog::backdrop{background:rgba(1,28,35,.55)}
     <h2 id="showTitle"></h2>
     <button class="round" type="button" id="full" aria-label="ټوله پرده"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   </div>
+  <button class="round zoomClose" type="button" id="unzoom" aria-label="بند کړئ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <!-- خانة الفراغ: تظهر فقط للجمل التي فيها (...) -->
   <div class="fill" id="fillBox">
     <label for="fill">دلته ولیکئ</label>
@@ -234,12 +287,13 @@ dialog::backdrop{background:rgba(1,28,35,.55)}
 <section id="card" class="view">
   <div class="top">
     <button class="round" type="button" data-back aria-label="شاته"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
-    <h2>زما بیړنی کارت</h2><span></span>
+    <h2>زما بېړنی کارت</h2><span></span>
   </div>
   <div class="card ecard g-red"><p class="h-ar ar" id="hAr"></p><p class="h-en en" id="hEn" dir="ltr"></p><p class="h-ps" id="hPs"></p></div>
   <dl class="kv ar" id="kv"></dl>
   <div class="dial" id="dial"></div>
   <button type="button" class="edit" id="editCard">کارت ډک کړئ یا یې بدل کړئ</button>
+  <button type="button" class="wipe" id="wipeCard" hidden>زما معلومات پاک کړئ <span class="ar">· حذف بياناتي</span></button>
   <p class="private">دا معلومات یوازې ستاسو په موبایل کې ساتل کېږي او چا ته نه لېږل کېږي</p>
 </section>
 
@@ -267,7 +321,7 @@ dialog::backdrop{background:rgba(1,28,35,.55)}
 <!-- ============ نافذة تعبئة بطاقة الطوارئ ============ -->
 <dialog id="cardDlg">
   <form class="dlg" id="cardForm" method="dialog">
-    <h3>زما بیړنی کارت</h3>
+    <h3>زما بېړنی کارت</h3>
     <div id="cardFields"></div>
     <p class="saved" id="savedMsg"></p>
     <div class="row">
@@ -320,6 +374,12 @@ const SHOW_INFO = {
 };
 /* جمل الفراغ التي تُملأ تلقائيًا من البطاقة */
 const PREFILL = {p_032:'room_number'};
+const FILL_NUM = {p_032:1, p_088:1};          // خانات تُكتب فيها أرقام فقط
+const HIDDEN = ['cat_work'];
+/* معلومات التواصل (يضيفها أبو سعد): {label, value, href} */
+const CONTACT = [
+  {label:'واتساب', value:'0598799546', href:'https://wa.me/966598799546', icon:'wa'}
+];                  // أقسام مخفية الآن (عباراتها باقية في data.json)
 
 /* الردود الجاهزة: العربي يلمس العربية، فيظهر للزائر معناها بالبشتو */
 const REPLIES = [
@@ -331,7 +391,7 @@ const REPLIES = [
   {ar:'لَا يُوجَد',          ps:'نشته'},
   {ar:'بَعْدَ قَلِيل',        ps:'لږ وروسته'},
   {ar:'تَعَالَ مَعِي',        ps:'له ما سره راشه'},
-  {ar:'لَا أَدْرِي، اسْأَلْ شَخْصًا آخَرَ', ps:'نه پوهیږم، له بل چا وپوښته'}
+  {ar:'لَا أَدْرِي، اسْأَلْ شَخْصًا آخَرَ', ps:'نه پوهېږم، له بل چا وپوښته'}
 ];
 
 /* ردود خاصة ببعض الأسئلة: تظهر فوق الردود العامة */
@@ -350,7 +410,7 @@ const REPLY_SETS = {
   yesno: [
     {ar:'نَعَمْ', ps:'هو'},
     {ar:'لَا',   ps:'نه'},
-    {ar:'لَا أَعْرِفُ', ps:'نه پوهیږم'}
+    {ar:'لَا أَعْرِفُ', ps:'نه پوهېږم'}
   ],
   time: [
     {ar:'الْآنَ',           ps:'اوس'},
@@ -358,7 +418,7 @@ const REPLY_SETS = {
     {ar:'بَعْدَ نِصْفِ سَاعَةٍ', ps:'نیم ساعت وروسته'},
     {ar:'بَعْدَ سَاعَةٍ',     ps:'یو ساعت وروسته'},
     {ar:'غَدًا',            ps:'سبا'},
-    {ar:'لَا أَعْرِفُ',       ps:'نه پوهیږم'}
+    {ar:'لَا أَعْرِفُ',       ps:'نه پوهېږم'}
   ]
 };
 const PHRASE_REPLIES = {
@@ -380,11 +440,14 @@ const ART = {
   tawaf:'<svg class="art" viewBox="0 0 80 80"><ellipse cx="40" cy="70" rx="28" ry="5" fill="#000" opacity=".15"/><circle cx="40" cy="42" r="26" fill="none" stroke="#F7F5E6" stroke-width="4" stroke-dasharray="12 7"/><path d="M62 30l4-8 3 9z" fill="#F7F5E6"/><path d="M30 34l10-4 10 4v16l-10 4-10-4z" fill="#13262a"/><path d="M30 38l10 4 10-4v3l-10 4-10-4z" fill="#F0EDCC"/></svg>',
   dome:'<svg class="art" viewBox="0 0 80 80"><ellipse cx="40" cy="71" rx="28" ry="5" fill="#02343F" opacity=".15"/><rect x="16" y="46" width="40" height="24" rx="3" fill="#F7F5E6"/><path d="M18 46a18 18 0 0 1 36 0z" fill="#1d6b57"/><path d="M36 28v-8M36 18a2 2 0 1 0 .1 0" stroke="#B8664A" stroke-width="2.5"/><rect x="60" y="22" width="8" height="48" rx="2" fill="#F7F5E6"/><path d="M59 22l5-10 5 10z" fill="#02343F"/><path d="M30 70V58a6 6 0 0 1 12 0v12z" fill="#02343F"/></svg>',
   tent:'<svg class="art" viewBox="0 0 80 80"><ellipse cx="40" cy="71" rx="30" ry="5" fill="#02343F" opacity=".15"/><path d="M8 68L40 20l32 48z" fill="#F7F5E6"/><path d="M40 20l32 48H52z" fill="#e2dcc0"/><path d="M33 68l7-20 7 20z" fill="#02343F"/><path d="M40 20v-8" stroke="#B8664A" stroke-width="3"/><path d="M40 12l9 3-9 3z" fill="#B8664A"/></svg>',
-  gate:'<svg class="art" viewBox="0 0 80 80"><ellipse cx="40" cy="71" rx="28" ry="5" fill="#000" opacity=".18"/><path d="M14 70V34a26 26 0 0 1 52 0v36z" fill="#F7F5E6"/><path d="M24 70V38a16 16 0 0 1 32 0v32z" fill="#02343F"/><circle cx="40" cy="22" r="6" fill="#B8664A"/><text x="40" y="26" font-size="9" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700">1</text><rect x="38" y="44" width="4" height="12" rx="2" fill="#F0EDCC"/></svg>',
+  gate:'<svg class="art" viewBox="0 0 80 80"><ellipse cx="40" cy="71" rx="28" ry="5" fill="#000" opacity=".18"/><path d="M14 70V34a26 26 0 0 1 52 0v36z" fill="#F7F5E6"/><path d="M24 70V38a16 16 0 0 1 32 0v32z" fill="#02343F"/><circle cx="40" cy="22" r="6" fill="#B8664A"/><rect x="38" y="44" width="4" height="12" rx="2" fill="#F0EDCC"/></svg>',
   bag:'<svg class="art" viewBox="0 0 80 80"><ellipse cx="40" cy="71" rx="28" ry="5" fill="#000" opacity=".15"/><path d="M30 26v-6a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v6" stroke="#F7F5E6" stroke-width="4" fill="none"/><rect x="12" y="26" width="56" height="40" rx="7" fill="#F7F5E6"/><rect x="12" y="40" width="56" height="6" fill="#02343F" opacity=".85"/><rect x="35" y="37" width="10" height="12" rx="2" fill="#B8664A"/></svg>',
   star:'<svg class="art" viewBox="0 0 80 80"><path d="M40 6l7 14 15-3-3 15 14 8-14 8 3 15-15-3-7 14-7-14-15 3 3-15-14-8 14-8-3-15 15 3z" fill="#02343F"/><path d="M40 26l4 9 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#F0EDCC"/></svg>'
 };
 const STAR = '<svg viewBox="0 0 42 42"><path d="M21 1l5.3 7.2 8.8-1.4-1.4 8.8L41 21l-7.3 5.4 1.4 8.8-8.8-1.4L21 41l-5.3-7.2-8.8 1.4 1.4-8.8L1 21l7.3-5.4-1.4-8.8 8.8 1.4z" fill="none" stroke="#B8664A" stroke-width="1.8"/></svg>';
+const ICON = {
+  wa:'<svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#25D366"/><path d="M16 7.2a8.8 8.8 0 0 0-7.6 13.2L7.2 25l4.7-1.2A8.8 8.8 0 1 0 16 7.2zm0 16a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.8.7.8-2.7-.2-.3A7.2 7.2 0 1 1 16 23.2zm4-5.4c-.2-.1-1.3-.6-1.5-.7s-.3-.1-.5.1l-.7.9c-.1.1-.3.2-.5.1a5.9 5.9 0 0 1-2.9-2.5c-.2-.4.2-.4.6-1.2a.4.4 0 0 0 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.4 4.4 0 0 0 .9 2.3 10 10 0 0 0 3.8 3.4c1.4.6 2 .6 2.7.5a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z" fill="#fff"/></svg>'
+};
 const CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>';
 const GO = '<span class="go">ورشئ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span>';
 
@@ -394,6 +457,13 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);   // أرقام البشتو
 const slug = id => id.replace(/_/g, '-');                          // p_002 ← p-002 في الرابط
 const BLANK = '(...)';
+const latin = s => String(s).replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+/* ما يكتبه الزائر في خانة الفراغ يُحفظ في الجوال لكل جملة */
+const fills = {
+  all(){ try{ return JSON.parse(localStorage.getItem('pilgrim.fills') || '{}') }catch(e){ return {} } },
+  get(id){ return this.all()[id] },
+  set(id, v){ try{ const a = this.all(); if (v) a[id] = v; else delete a[id]; localStorage.setItem('pilgrim.fills', JSON.stringify(a)); }catch(e){} }
+};
 let DATA = null, current = null, currentList = null;
 
 /* بطاقة الطوارئ تُحفظ في الجوال نفسه (لا تُرسل لأحد) */
@@ -419,7 +489,7 @@ function drawHome(){
   };
   $('tiles').innerHTML =
     `<button type="button" class="card wide g-red" data-go="card">${WAVE}${ART.siren}
-       <div><b>زما بیړنی کارت</b><small class="ar">بطاقة الطوارئ · ${DATA.card.quick_dial.map(d => esc(d.number)).join(' · ')}</small></div></button>
+       <div><b>زما بېړنی کارت</b><small class="ar">بطاقة الطوارئ · ${DATA.card.quick_dial.map(d => esc(d.number)).join(' · ')}</small></div></button>
      <button type="button" class="card wide g-sand" data-go="fav">${WAVE}${ART.star}
        <div><b>مهمې جملې</b><small>${fa(favN)} جملې</small></div></button>
      <div class="grid">${DATA.categories.map(tile).join('')}</div>`;
@@ -427,6 +497,7 @@ function drawHome(){
 
 /* ================= التنقل بين الشاشات (عبر # في الرابط، فيعمل زر الرجوع في الجوال) ================= */
 function showView(id){
+  if (id !== 'show') setZoom(false);
   document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === id));
   window.scrollTo(0,0);
 }
@@ -435,6 +506,10 @@ function route(){
   if (!DATA) return;
   const h = location.hash.slice(1);
   if (h === 'card') return openCard();
+  if (h === 'contact') {
+    $('contacts').innerHTML = CONTACT.map(c => `<a href="${esc(c.href)}" target="_blank" rel="noopener">${ICON[c.icon] || ''}<span><small class="ar">${esc(c.label)}</small><span dir="ltr">${esc(c.value)}</span></span></a>`).join('');
+    return showView('contact');
+  }
   if (h === 'fav') return openList({id:'fav', title:{ps:'مهمې جملې', ar:'عبارات مهمة'}, phrases:DATA.favs}, {g:'g-sand', art:'star'});
   const cat = DATA.categories.find(c => slug(c.id) === h);
   if (cat) return openList(cat, LOOK[cat.id]);
@@ -504,6 +579,13 @@ function arText(p){
   return p.text.ar.replace(BLANK, v || '......');
 }
 
+function psText(p){
+  const t = p.text.ps || '';
+  if (!t.includes(BLANK)) return t;
+  const v = $('fill').value.trim();
+  return t.replace(BLANK, v || '......');
+}
+
 function enText(p){
   const t = p.text.en || '';
   if (!t.includes(BLANK)) return t;
@@ -524,10 +606,14 @@ function openPhrase(p, list){
   const hasBlank = p.text.ar.includes(BLANK);
   $('fillBox').classList.toggle('on', hasBlank);
   const card = store.get();
-  if (!same) $('fill').value = hasBlank && PREFILL[p.id] ? (card[PREFILL[p.id]] || '') : '';
+  if (!same) {
+    const saved = fills.get(p.id);
+    $('fill').value = !hasBlank ? '' : saved != null ? saved : PREFILL[p.id] ? (card[PREFILL[p.id]] || '') : '';
+    $('fill').inputMode = FILL_NUM[p.id] ? 'numeric' : 'text';
+  }
 
   $('bigAr').textContent = arText(p);
-  $('bigPs').textContent = p.text.ps;
+  $('bigPs').textContent = psText(p);
   $('bigEn').textContent = enText(p);
 
   // بيانات من البطاقة تظهر تحت بعض الجمل
@@ -537,17 +623,21 @@ function openPhrase(p, list){
   if (keys) {
     const rows = keys.filter(k => card[k]).map(k => {
       const f = FIELDS.find(x => x.k === k);
-      const val = f.tel ? `<a href="tel:${esc(card[k].replace(/[^\d+]/g,''))}" style="color:inherit" dir="ltr">${esc(card[k])}</a>` : esc(card[k]);
+      const val = f.tel ? `<a href="tel:${esc(latin(card[k]).replace(/[^\d+]/g,''))}" style="color:inherit" dir="ltr">${esc(card[k])}</a>` : esc(card[k]);
       return `<div class="r"><span>${esc(f.ar)}:</span>${val}</div>`;
     });
     if (rows.length) { box.className = 'ar on g-pet'; box.innerHTML = rows.join(''); }
-    else { box.className = 'on empty'; box.textContent = 'تر اوسه مو بیړنی کارت نه دی ډک کړی، له کور پاڼې یې ډک کړئ'; }
+    else { box.className = 'on empty'; box.textContent = 'تر اوسه مو بېړنی کارت نه دی ډک کړی، له کور پاڼې یې ډک کړئ'; }
   }
   $('voiceNote').classList.remove('on');
   showView('show');
   fitText();
 }
-$('fill').addEventListener('input', () => { if (current) { $('bigAr').textContent = arText(current); $('bigEn').textContent = enText(current); fitText(); } });
+$('fill').addEventListener('input', () => {
+  if (!current) return;
+  fills.set(current.id, $('fill').value.trim());
+  $('bigAr').textContent = arText(current); $('bigPs').textContent = psText(current); $('bigEn').textContent = enText(current); fitText();
+});
 const step = d => { const i = currentList.indexOf(current) + d; if (currentList[i]) location.replace('#' + slug(currentList[i].id)); };
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
@@ -591,12 +681,20 @@ function speak(text){
 $('play').onclick = () => current && speak(arText(current));
 
 /* ملء الشاشة عند عرض الجملة */
-$('full').onclick = () => {
+/* يكبّر الجملة داخل الصفحة دائمًا (يعمل في كل جوال)، ويطلب ملء الشاشة حيث يسمح المتصفح */
+function setZoom(on){
+  const v = $('show'); if (!v) return;
+  if (v.classList.contains('zoom') === on) return;
+  v.classList.toggle('zoom', on);
   try {
-    if (document.fullscreenElement) document.exitFullscreen();
-    else document.documentElement.requestFullscreen().then(fitText, () => {});
+    if (on && document.documentElement.requestFullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {}).finally?.(fitText);
+    if (!on && document.fullscreenElement) document.exitFullscreen().catch(() => {});
   } catch(e) {}
-};
+  if (v.classList.contains('on')) fitText();
+}
+$('full').onclick = () => setZoom(true);
+$('unzoom').onclick = () => setZoom(false);
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) setZoom(false); });
 
 /* ================= بطاقة الطوارئ ================= */
 function openCard(){
@@ -605,14 +703,20 @@ function openCard(){
   $('hPs').textContent = t.header_ps;
   $('hEn').textContent = t.header_en || '';
   const rows = FIELDS.filter(f => c[f.k]).map(f =>
-    `<div><dt>${esc(f.ar)}</dt><dd>${f.tel ? `<a href="tel:${esc(c[f.k].replace(/[^\d+]/g,''))}" style="color:inherit">${esc(c[f.k])}</a>` : esc(c[f.k])}</dd></div>`);
+    `<div><dt>${esc(f.ar)}</dt><dd>${f.tel ? `<a href="tel:${esc(latin(c[f.k]).replace(/[^\d+]/g,''))}" style="color:inherit">${esc(c[f.k])}</a>` : esc(c[f.k])}</dd></div>`);
   $('kv').innerHTML = rows.length ? rows.join('') : '<span class="none" style="font-family:Estedad,sans-serif">کارت لا تش دی. لاندې تڼۍ ووهئ او ډک یې کړئ.</span>';
   $('dial').innerHTML = t.quick_dial.map((d,i) =>
     `<a class="${i ? 'g-clay' : 'g-red'}" href="tel:${esc(d.number)}"><b>${esc(d.number)}</b><small>${esc(d.label_ps)}</small><small class="ar">${esc(d.label_ar)}</small></a>`).join('')
     // زر الاتصال بالمشرف: يظهر فقط إذا كُتب رقمه في البطاقة
-    + (c.supervisor_phone ? `<a class="g-pet wide2" href="tel:${esc(c.supervisor_phone.replace(/[^\d+]/g,''))}"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span><b>زما مشر ته زنګ ووهئ</b><small class="ar" style="display:block">اتصل بالمشرف</small></span></a>` : '');
+    + (c.supervisor_phone ? `<a class="g-pet wide2" href="tel:${esc(latin(c.supervisor_phone).replace(/[^\d+]/g,''))}"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span><b>زما مشر ته زنګ ووهئ</b><small class="ar" style="display:block">اتصل بالمشرف</small></span></a>` : '');
+  $('wipeCard').hidden = !Object.values(c).some(Boolean);
   showView('card');
 }
+$('wipeCard').onclick = () => {
+  if (!confirm('ټول معلومات پاک کړم؟ دا بېرته نه راګرځي.\nحذف كل البيانات؟')) return;
+  try { ['pilgrim.card','pilgrim.home','pilgrim.fills'].forEach(k => localStorage.removeItem(k)); } catch(e) {}
+  openCard();
+};
 $('editCard').onclick = () => {
   const c = store.get();
   $('cardFields').innerHTML = FIELDS.map(f =>
@@ -625,7 +729,19 @@ $('cardForm').onsubmit = e => {
   e.preventDefault();
   const c = {};
   FIELDS.forEach(f => c[f.k] = $('f-' + f.k).value.trim());
+  $('savedMsg').className = 'saved';
+  // رقم المشرف: أرقام فقط، ويُقبل + في أوله (وتُحوَّل الأرقام العربية والبشتو إلى أرقام الاتصال)
+  if (c.supervisor_phone) {
+    const t = latin(c.supervisor_phone).replace(/[\s-]/g, '');
+    if (!/^\+?\d{7,15}$/.test(t)) {
+      $('savedMsg').className = 'saved err';
+      $('savedMsg').textContent = 'د مشر شمېره سمه نه ده. یوازې عددونه ولیکئ، په پیل کې + هم کېدای شي.';
+      $('f-supervisor_phone').focus(); return;
+    }
+    c.supervisor_phone = t;
+  }
   const ok = store.set(c);
+  Object.keys(PREFILL).forEach(id => fills.set(id, ''));   // رقم الغرفة الجديد يحلّ محل المكتوب سابقًا
   $('savedMsg').textContent = ok ? 'خوندي شو' : 'دلته خوندي نه شو، خو تر هغه چې پاڼه خلاصه وي ښکاري.';
   openCard();
   if (ok) setTimeout(() => $('cardDlg').close(), 700);
@@ -676,6 +792,30 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', paintMod
 paintMode();
 if ('speechSynthesis' in window) speechSynthesis.getVoices();  // تحميل الأصوات مبكرًا
 
+/* ================= إرشاد التثبيت ================= */
+{
+  const bar = $('install'), how = $('instHow'), btn = $('instDo');
+  const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const off = () => { try { return localStorage.getItem('pilgrim.install') === 'off' } catch(e) { return false } };
+  let ask = null;
+  addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); ask = e;
+    if (installed() || off()) return;
+    how.textContent = 'بې انټرنېټه هم کار کوي'; btn.hidden = false; bar.classList.add('on');
+  });
+  btn.onclick = async () => { if (!ask) return; ask.prompt(); try { await ask.userChoice; } catch(e) {} ask = null; bar.classList.remove('on'); };
+  $('instX').onclick = () => { bar.classList.remove('on'); try { localStorage.setItem('pilgrim.install', 'off'); } catch(e) {} };
+  addEventListener('appinstalled', () => bar.classList.remove('on'));
+  // إن لم يعرض المتصفح زر التثبيت بنفسه: نكتب الخطوات
+  setTimeout(() => {
+    if (ask || installed() || off()) return;
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    how.textContent = ios ? 'په Safari کې د شریکولو تڼۍ ووهئ، بیا «Add to Home Screen» وټاکئ.'
+                          : 'په Chrome کې ⋮ ووهئ، بیا «Install app» یا «Add to Home screen» وټاکئ.';
+    bar.classList.add('on');
+  }, 2500);
+}
+
 /* العمل دون إنترنت: عامل الخدمة sw.js يحفظ الملفات في الجوال بعد أول فتح.
    يعمل حين يُنشر التطبيق على موقع عادي (GitHub Pages)، أما في صفحة المعاينة الخاصة فيرفضه المتصفح بلا ضرر. */
 try { if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {}); } catch(e) {}
@@ -683,6 +823,7 @@ try { if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js'
 /* ================= تحميل الملف data.json ثم البدء ================= */
 fetch('data.json').then(r => r.json()).then(d => {
   const byId = {}, favs = [];
+  d.categories = d.categories.filter(c => !HIDDEN.includes(c.id));
   d.categories.sort((a,b) => a.order - b.order).forEach(c => c.phrases.forEach(p => {
     p._cat = c; byId[p.id] = p; if (p.is_favorite_default) favs.push(p);
   }));
